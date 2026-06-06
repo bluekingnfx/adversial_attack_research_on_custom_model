@@ -1,4 +1,4 @@
-# Adversarial Attacks on Metastatic Tissue Classification
+# Adversarial Attacks on Metastatic Tissue Classification.
 
 This project investigates the robustness of deep learning models against adversarial attacks, specifically focusing on the **Projected Gradient Descent (PGD)** attack. The study is conducted using the **PatchCamelyon (PCam)** dataset to classify metastatic tissue in histopathologic scans.
 
